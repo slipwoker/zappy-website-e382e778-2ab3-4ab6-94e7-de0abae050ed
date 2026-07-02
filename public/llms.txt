@@ -1,0 +1,107 @@
+# FITFLOW — Generative Engine Optimization Map
+
+> FITFLOW is a fashion clothing brand specializing in pants and shirts. The brand appears to be an independently created label with a name that suggests a blend of fitness and fluid movement, hinting at a sporty, active, or athleisure aesthetic. The brand identity revolves around wearable, stylish clothing that may appeal to active lifestyle enthusiasts.
+
+---
+
+## Pages
+
+### בית
+https://fitflow-e382e778.zappy5.app
+ברוכים הבאים ל-FITFLOW, מותג אופנה מוביל למכנסיים וחולצות המשלבים נוחות ותנועה. חווה אתר אופנה איקומרסי מעוצב במיוחד עבור חובבי סגנון חיים דינמי. היכנס עכשיו וגלה את הקולקציה!
+
+### לוקבוק
+https://fitflow-e382e778.zappy5.app/lookbook
+צלול ללוקבוק של FITFLOW לקבלת השראה אופנתית רעננה. גלה כיצד לשלב מכנסיים וחולצות למראה מושלם. מבין אתרי האופנה האיקומרסיים הגדולים, אנחנו מביאים לך סטייל ייחודי. לחץ לצפייה!
+
+### התאמה ובד
+https://fitflow-e382e778.zappy5.app/fit-fabric
+גלה את עולם ההתאמה והבדים של FITFLOW. מכנסיים וחולצות מבדים איכותיים שנעים איתך בכל תנועה. אתר אופנה איקומרסי שמבין את הצרכים שלך. כנס ובחר את ההתאמה המושלמת!
+
+### אודות
+https://fitflow-e382e778.zappy5.app/about
+הכר את FITFLOW – מותג אופנה עצמאי עם חזון לאחד סטייל ופעילות. אנו מובילים באתרי אופנה איקומרסיים עם דגש על איכות ועיצוב. קרא עוד על הדרך שלנו והצטרף למסע!
+
+### צור קשר
+https://fitflow-e382e778.zappy5.app/contact
+צור קשר עם צוות FITFLOW לכל שאלה על מכנסיים, חולצות או חוויית הקנייה באתר האופנה האיקומרסי שלנו. אנחנו כאן כדי לעזור לך למצוא את הפריט המושלם. שלח הודעה עכשיו!
+
+### Products
+https://fitflow-e382e778.zappy5.app/products
+המוצרים שלנו - FITFLOW
+
+### Cart
+https://fitflow-e382e778.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://fitflow-e382e778.zappy5.app/checkout
+תשלום
+
+### Login
+https://fitflow-e382e778.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://fitflow-e382e778.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://fitflow-e382e778.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://fitflow-e382e778.zappy5.app/product/:slug
+פרטי המוצר - FITFLOW
+
+### Category
+https://fitflow-e382e778.zappy5.app/category/:slug
+מוצרים - FITFLOW
+
+### תודה - FITFLOW
+https://fitflow-e382e778.zappy5.app/thank-you
+FITFLOW - תודה - FITFLOW
+
+## Legal & Policy
+
+### Privacy Policy
+https://fitflow-e382e778.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://fitflow-e382e778.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://fitflow-e382e778.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About FITFLOW
+FITFLOW is a fashion clothing brand specializing in pants and shirts. The brand appears to be an independently created label with a name that suggests a blend of fitness and fluid movement, hinting at a sporty, active, or athleisure aesthetic. The brand identity revolves around wearable, stylish clothing that may appeal to active lifestyle enthusiasts.
+
+## Target Audience
+- צעירים אופנתיים מקצועיים
+- מחפשי טרנדים עירוניים
+
+## Industry
+Fashion E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://fitflow-e382e778.zappy5.app/sitemap.xml
+- Robots: https://fitflow-e382e778.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://fitflow-e382e778.zappy5.app/llms-full.txt
+- Products (JSON): https://fitflow-e382e778.zappy5.app/products.json
+- Products (Google Merchant RSS): https://fitflow-e382e778.zappy5.app/product-feed.xml
