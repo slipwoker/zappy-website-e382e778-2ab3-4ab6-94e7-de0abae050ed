@@ -2,13 +2,13 @@
 
 FITFLOW is a fashion clothing brand specializing in pants and shirts. The brand appears to be an independently created label with a name that suggests a blend of fitness and fluid movement, hinting at a sporty, active, or athleisure aesthetic. The brand identity revolves around wearable, stylish clothing that may appeal to active lifestyle enthusiasts.
 
-Source: https://fitflow-e382e778.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את סגנון החיים הפעיל — FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app
+URL: https://example.com
 Description: ברוכים הבאים ל-FITFLOW, מותג אופנה מוביל למכנסיים וחולצות המשלבים נוחות ותנועה. חווה אתר אופנה איקומרסי מעוצב במיוחד עבור חובבי סגנון חיים דינמי. היכנס עכשיו וגלה את הקולקציה!
 
 גלה את סגנון החיים הפעיל — FITFLOW
@@ -413,7 +413,7 @@ FITFLOW נולד מתוך אהבה לבגדים שעובדים איתך, לא נ
 
 ## השראה ויזואלית לכל יום — FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app/lookbook
+URL: https://example.com/lookbook
 Description: צלול ללוקבוק של FITFLOW לקבלת השראה אופנתית רעננה. גלה כיצד לשלב מכנסיים וחולצות למראה מושלם. מבין אתרי האופנה האיקומרסיים הגדולים, אנחנו מביאים לך סטייל ייחודי. לחץ לצפייה!
 
 השראה ויזואלית לכל יום — FITFLOW
@@ -793,7 +793,7 @@ Description: צלול ללוקבוק של FITFLOW לקבלת השראה אופנ
 
 ## בדים נעימים שמתאימים לך — FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app/fit-fabric
+URL: https://example.com/fit-fabric
 Description: גלה את עולם ההתאמה והבדים של FITFLOW. מכנסיים וחולצות מבדים איכותיים שנעים איתך בכל תנועה. אתר אופנה איקומרסי שמבין את הצרכים שלך. כנס ובחר את ההתאמה המושלמת!
 
 בדים נעימים שמתאימים לך — FITFLOW
@@ -1204,7 +1204,7 @@ Description: גלה את עולם ההתאמה והבדים של FITFLOW. מכנ
 
 ## הסיפור מאחורי התנועה — FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app/about
+URL: https://example.com/about
 Description: הכר את FITFLOW – מותג אופנה עצמאי עם חזון לאחד סטייל ופעילות. אנו מובילים באתרי אופנה איקומרסיים עם דגש על איכות ועיצוב. קרא עוד על הדרך שלנו והצטרף למסע!
 
 הסיפור מאחורי התנועה — FITFLOW
@@ -1621,7 +1621,7 @@ FITFLOW נולדה מתוך תשוקה ליצור בגדים שמספרים סי
 
 ## דברו איתנו על הסטייל שלכם — FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app/contact
+URL: https://example.com/contact
 Description: צור קשר עם צוות FITFLOW לכל שאלה על מכנסיים, חולצות או חוויית הקנייה באתר האופנה האיקומרסי שלנו. אנחנו כאן כדי לעזור לך למצוא את הפריט המושלם. שלח הודעה עכשיו!
 
 דברו איתנו על הסטייל שלכם — FITFLOW
@@ -2059,7 +2059,7 @@ FITFLOW הוא מותג דיגיטלי בנשמה, אבל אנחנו יודעי�
 
 ## מוצרים
 
-URL: https://fitflow-e382e778.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - FITFLOW
 
 מוצרים - FITFLOW
@@ -2307,7 +2307,7 @@ Description: המוצרים שלנו - FITFLOW
 
 ## עגלת קניות
 
-URL: https://fitflow-e382e778.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - FITFLOW
@@ -2531,7 +2531,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://fitflow-e382e778.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - FITFLOW
@@ -2941,7 +2941,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://fitflow-e382e778.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - FITFLOW
@@ -3172,7 +3172,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://fitflow-e382e778.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - FITFLOW
@@ -3558,7 +3558,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://fitflow-e382e778.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - FITFLOW
@@ -3806,7 +3806,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://fitflow-e382e778.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - FITFLOW
@@ -4083,7 +4083,7 @@ FITFLOW מחויבת לשביעות רצון לקוחותיה. מדיניות ז
 
 ## פרטי המוצר
 
-URL: https://fitflow-e382e778.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - FITFLOW
 
 פרטי המוצר - FITFLOW
@@ -4309,7 +4309,7 @@ Description: פרטי המוצר - FITFLOW
 
 ## מוצרים
 
-URL: https://fitflow-e382e778.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - FITFLOW
 
 מוצרים - FITFLOW
@@ -4559,7 +4559,7 @@ Description: מוצרים - FITFLOW
 
 ## מדיניות פרטיות
 
-URL: https://fitflow-e382e778.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4828,7 +4828,7 @@ FITFLOW ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי
 
 ## הצהרת נגישות
 
-URL: https://fitflow-e382e778.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5106,7 +5106,7 @@ FITFLOW מחויבת להנגיש את השירותים לכלל הציבור. �
 
 ## תנאי שימוש
 
-URL: https://fitflow-e382e778.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5403,7 +5403,7 @@ FITFLOW מספקת Fashion E-commerce דרך האתר. השירותים כפופ
 
 ## תודה - FITFLOW
 
-URL: https://fitflow-e382e778.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: FITFLOW - תודה - FITFLOW
 
 תודה - FITFLOW

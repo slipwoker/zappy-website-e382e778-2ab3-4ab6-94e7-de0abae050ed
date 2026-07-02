@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://fitflow-e382e778.zappy5.app
+https://example.com
 ברוכים הבאים ל-FITFLOW, מותג אופנה מוביל למכנסיים וחולצות המשלבים נוחות ותנועה. חווה אתר אופנה איקומרסי מעוצב במיוחד עבור חובבי סגנון חיים דינמי. היכנס עכשיו וגלה את הקולקציה!
 
 ### לוקבוק
-https://fitflow-e382e778.zappy5.app/lookbook
+https://example.com/lookbook
 צלול ללוקבוק של FITFLOW לקבלת השראה אופנתית רעננה. גלה כיצד לשלב מכנסיים וחולצות למראה מושלם. מבין אתרי האופנה האיקומרסיים הגדולים, אנחנו מביאים לך סטייל ייחודי. לחץ לצפייה!
 
 ### התאמה ובד
-https://fitflow-e382e778.zappy5.app/fit-fabric
+https://example.com/fit-fabric
 גלה את עולם ההתאמה והבדים של FITFLOW. מכנסיים וחולצות מבדים איכותיים שנעים איתך בכל תנועה. אתר אופנה איקומרסי שמבין את הצרכים שלך. כנס ובחר את ההתאמה המושלמת!
 
 ### אודות
-https://fitflow-e382e778.zappy5.app/about
+https://example.com/about
 הכר את FITFLOW – מותג אופנה עצמאי עם חזון לאחד סטייל ופעילות. אנו מובילים באתרי אופנה איקומרסיים עם דגש על איכות ועיצוב. קרא עוד על הדרך שלנו והצטרף למסע!
 
 ### צור קשר
-https://fitflow-e382e778.zappy5.app/contact
+https://example.com/contact
 צור קשר עם צוות FITFLOW לכל שאלה על מכנסיים, חולצות או חוויית הקנייה באתר האופנה האיקומרסי שלנו. אנחנו כאן כדי לעזור לך למצוא את הפריט המושלם. שלח הודעה עכשיו!
 
 ### Products
-https://fitflow-e382e778.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - FITFLOW
 
 ### Cart
-https://fitflow-e382e778.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://fitflow-e382e778.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://fitflow-e382e778.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://fitflow-e382e778.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://fitflow-e382e778.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://fitflow-e382e778.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - FITFLOW
 
 ### Category
-https://fitflow-e382e778.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - FITFLOW
 
 ### תודה - FITFLOW
-https://fitflow-e382e778.zappy5.app/thank-you
+https://example.com/thank-you
 FITFLOW - תודה - FITFLOW
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://fitflow-e382e778.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://fitflow-e382e778.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://fitflow-e382e778.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -100,8 +100,8 @@ Fashion E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://fitflow-e382e778.zappy5.app/sitemap.xml
-- Robots: https://fitflow-e382e778.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://fitflow-e382e778.zappy5.app/llms-full.txt
-- Products (JSON): https://fitflow-e382e778.zappy5.app/products.json
-- Products (Google Merchant RSS): https://fitflow-e382e778.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
